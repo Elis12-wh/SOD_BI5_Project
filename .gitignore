@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environment and temporary files
+.env
+.venv/
+.virtual_documents/
+anaconda_projects/
+.ipynb_checkpoints/
+.DS_Store
