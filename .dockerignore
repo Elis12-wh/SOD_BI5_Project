@@ -1,0 +1,17 @@
+.git
+.gitignore
+.venv
+.env
+.env.*
+data/
+notebooks/
+docs/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.ipynb
+*.csv
+*.zip
+.DS_Store
+.virtual_documents/
+anaconda_projects/

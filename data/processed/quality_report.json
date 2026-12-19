@@ -1,0 +1,21 @@
+{
+  "input_file": "usd_rates_2024_2026_2026-12-14_13-18-20_063829_UTC.csv",
+  "input_sha256": "0e96c38c8cae7924a952e958f68f452b9a7c0578c170876217e67e357deed0bb",
+  "input_rows": 720,
+  "output_rows": 720,
+  "rows_removed": 0,
+  "retention_pct": 100.0,
+  "input_columns": 5,
+  "output_columns": 11,
+  "raw_exact_duplicates": 0,
+  "business_key_unique": true,
+  "critical_missing_values": 0,
+  "iqr_outliers": 1,
+  "min_rate": 70.7902,
+  "max_rate": 109.5782,
+  "mean_rate": 85.2006,
+  "first_date": "2024-01-10",
+  "last_date": "2026-12-01",
+  "assert_checks_passed": 14,
+  "status": "success"
+}
