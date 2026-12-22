@@ -3,3 +3,5 @@ jupyterlab==4.4.9
 ipykernel==6.29.5
 
 requests==2.32.5
+matplotlib==3.11.2
+seaborn==0.13.2
